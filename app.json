@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Supabase Auth App",
+    "slug": "supabase-auth-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0f172a",
+    "splash": { "backgroundColor": "#0f172a" },
+    "android": {
+      "package": "com.teamsolo.supabaseauth",
+      "adaptiveIcon": { "backgroundColor": "#0f172a" }
+    },
+    "plugins": [],
+    "sdkVersion": "51.0.0"
+  }
+}
